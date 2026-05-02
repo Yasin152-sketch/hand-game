@@ -1,0 +1,16 @@
+{
+  "name": "blogexpress",
+  "version": "1.0.0",
+  "description": "this final practice file inside a folder!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "yasin shaikh",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.7",
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  }
+}
